@@ -10,4 +10,7 @@ Technology Stack
 Here are the application screenshot
 
 Home 
-![](blob:https://web.telegram.org/ad930f80-f63d-4308-b3a5-bdd117d296c7)
+![Home Screen](https://drive.google.com/file/d/1dHLKjOLxNTkHngl4OgJ5wpZYQrTfG0TX/view?usp=sharing)
+
+After Search
+![Show Tweets](https://drive.google.com/file/d/1rinfpZJ6fkbbHQcAEio8eFgexY-3HNcf/view?usp=sharing)
