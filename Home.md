@@ -9,8 +9,5 @@ Technology Stack
 
 Here are the application screenshot
 
-Home 
-![Home Screen](https://drive.google.com/file/d/1dHLKjOLxNTkHngl4OgJ5wpZYQrTfG0TX/view?usp=sharing)
-
-After Search
-![Show Tweets](https://drive.google.com/file/d/1rinfpZJ6fkbbHQcAEio8eFgexY-3HNcf/view?usp=sharing)
+[Home](https://drive.google.com/file/d/1dHLKjOLxNTkHngl4OgJ5wpZYQrTfG0TX/view?usp=sharing)
+[After Search](https://drive.google.com/file/d/1rinfpZJ6fkbbHQcAEio8eFgexY-3HNcf/view?usp=sharing)
